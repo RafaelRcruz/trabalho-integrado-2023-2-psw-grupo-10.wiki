@@ -85,7 +85,8 @@ O cronograma está em meses, a partir do início do projeto
 
 
 
-![image](https://github.com/RafaelRcruz/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/b3510943-b743-417c-af40-41bf522661d9)
+![image](https://github.com/RafaelRcruz/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/88fcadb3-fb5a-4ef6-b4c9-c0aecb91c011)
+
 
 
 
