@@ -88,10 +88,10 @@ O cronograma está em meses, a partir do início do projeto
 
 
 
-Gerente de Projeto Designado
+11 - Gerente de Projeto Designado
 O gerente de Projeto designado que terá responsabilidades e nível de autoridade é o Rafael.
 
-Critérios de aceitação e término do projeto
+12 - Critérios de aceitação e término do projeto
 Os principais critérios de aceitação e término do projeto são:
 
 ● O sistema estar utilizável, tendo sido aprovado pela fase de testes
@@ -100,7 +100,7 @@ Os principais critérios de aceitação e término do projeto são:
 
 ● A equipe de suporte de TI conhecer os recursos do sistema, bem como os procedimentos de resolução de problema mais comuns
 
-Recursos disponíveis
+13 = Recursos disponíveis
 Os principais recursos da empresa:
 
 ● Infraestrutura de TI já utilizada em outros sistemas.
