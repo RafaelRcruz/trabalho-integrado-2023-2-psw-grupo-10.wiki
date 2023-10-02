@@ -82,3 +82,30 @@ Os principais stakeholders são:
 10 Cronograma de Marcos
 
 O cronograma está em meses, a partir do início do projeto
+
+![image](https://github.com/RafaelRcruz/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/e5465384-484b-4fd7-ba9d-4130d250fd8c)
+
+
+
+
+Gerente de Projeto Designado
+O gerente de Projeto designado que terá responsabilidades e nível de autoridade é o Rafael.
+
+Critérios de aceitação e término do projeto
+Os principais critérios de aceitação e término do projeto são:
+
+● O sistema estar utilizável, tendo sido aprovado pela fase de testes
+
+● O sistema estar implementado na infraestrutura da empresa
+
+● A equipe de suporte de TI conhecer os recursos do sistema, bem como os procedimentos de resolução de problema mais comuns
+
+Recursos disponíveis
+Os principais recursos da empresa:
+
+● Infraestrutura de TI já utilizada em outros sistemas.
+
+● Expertise da equipe de desenvolvimento, que já participou de outros projetos.
+
+● O grau de aceitação das soluções da empresa.
+
