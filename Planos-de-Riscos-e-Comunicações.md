@@ -1,7 +1,7 @@
                                   Planos de Riscos e Comunicações
 
 
-![image](https://github.com/RafaelRcruz/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/bb930a64-4903-4b13-99bd-c6177d9427a5)
+![image](https://github.com/RafaelRcruz/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/3480b376-2565-4275-9260-ea3167ae4fa3)
 
 
 
@@ -21,15 +21,3 @@ Análise Quantitativa de Riscos
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-Estrutura Analítica de Custos e Riscos
