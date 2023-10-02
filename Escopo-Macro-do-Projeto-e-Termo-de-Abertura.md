@@ -1,0 +1,84 @@
+
+
+
+
+                                 Desenvolvimento do Software de Gestão Comercial
+
+
+
+
+
+                                                Termo de abertura
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Escopo Macro e Finalidade do Projeto
+Foi identificado que a empresa de desenvolvimento de softwares pode atuar em uma área nova, a de gestão comercial.
+
+Este projeto é o de desenvolvimento desta nova ferramenta.
+
+Tendo o intuito de criar um software que possa viabilizar um melhor funcionamento de um site de serviços e empregos freelancer. Procurando tornar o atendimento mais rápido e automatizado aos clientes. Além de tornar mais fácil o trabalho entre os funcionários da empresa. Buscando também oferecer um sistema mais moderno para o trabalho dos funcionários responsáveis pela parte de TI.
+
+Objetivos Mensuráveis do Projeto e Critérios de Sucesso
+O sistema deve está funcionando de forma coerente de acordo com a sua proposta. A empresa deve está utilizando o software implementado. Também é de fundamental importância, que os responsáveis por manipular o sistema e pela sua implementação, estejam antenados com o funcionamento adequado e na possível resolução de problemas.
+
+Requisitos de Alto nível
+O software deve ser capaz de ter um funcionamento para venda de forma online.
+
+O software deve ser capaz de ter um funcionamento para venda de forma presencial.
+
+O sistema deve possui cadastro de controle dos funcionários.
+
+É de fundamental importância que o sistema tenha opções de armazenamento dos valores vendidos.
+
+O software deve ser capaz de emitir um alerta, quando determinado serviço estiver esgotado.
+
+Para que haja um controle dos serviços que terminaram, é necessário que após a venda, os funcionários façam o registro no sistema.
+
+Descrição de Alto nível do Projeto e Seus Limites
+Não é necessário haver nos limites do projeto a parte do estabelecimento que cada atendente é responsável pelo atendimento. Em caso de serviços não aptos para venda, não é necessário fazer o registro no software, só precisa que algum funcionário substitua o serviço por outro que esteja apto.
+
+Risco Geral do Projeto
+O primeiro risco é a complexidade do desenvolvimento do software, em que há um impacto médio para que o sistema seja implementado da forma mais eficiente possível.
+
+O segundo risco é inerente à segurança dos dados dos clientes, no quesito de perda de dados, e possíveis vazamentos. O impacto é alto, pois é um imprevisto que pode causar em perda de dados dos clientes, questões judiciais e perda da confiança da empresa, mas o risco é baixo, pois a empresa já está preparada para este tipo de serviço. Também existe a mitigação de ter uma equipe de TI que mantenha a operacionalidade e segurança da infraestrutura.
+
+O terceiro risco é a baixa adesão dos clientes à nossa solução. O impacto é alto, pois infere em custos de produção sem retorno, a probabilidade é baixa, pois é possível mitigar esse risco com uma estratégia de marketing.
+
+Lista de Partes Interessadas Chave
+Os clientes visados são aqueles que necessitam de ofertas de emprego das mais diversas áreas. Uma parte de fundamental importância é o dono de cada oferta de emprego freelancer.
+
+Requisitos Para Aprovação do Projeto
+Quem vai decidir o sucesso do projeto é o dono da site. Quem autoriza o encerramento do projeto é o pessoal da diretoria da empresa em conjunto ao dono do site.
+
+Critérios de Término do Projeto
+Valor agregado, tendo em base o índice de desempenho de custo.
+
+Principais stakeholders
+Os principais stakeholders são:
+
+● O gerente do departamento de desenvolvimento de sistemas, pois ele será o encarregado direto no desenvolvimento deste sistema, além de manter uma equipe de manutenção
+
+● O gerente do departamento de infraestrutura, pois será o responsável por manter funcionando o sistema depois de implementado
+
+● O gerente do departamento de suporte, pois terá que treinar uma equipe para dar suporte aos clientes
+
+● A direção da empresa, pois é um projeto que envolve vários departamentos
+
+10 Cronograma de Marcos
+
+O cronograma está em meses, a partir do início do projeto
