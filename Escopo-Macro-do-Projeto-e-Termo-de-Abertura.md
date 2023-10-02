@@ -83,7 +83,8 @@ Os principais stakeholders são:
 
 O cronograma está em meses, a partir do início do projeto
 
-![image](https://github.com/RafaelRcruz/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/e5465384-484b-4fd7-ba9d-4130d250fd8c)
+![image](https://github.com/RafaelRcruz/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/d2e53b15-2bc4-4b51-a79b-51467c063edd)
+
 
 
 
