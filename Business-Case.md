@@ -94,7 +94,8 @@ Custo de Marketing
 Para calcular quanto deve ser gasto com o marketing foi levado em consideração a ferramenta [Google ADS](https://ads.google.com/home/), onde gastar 6000 por mês vai trazer ao negócio em média de 5.140 a 10.060 cliques por mês e levando em conta um conversão de 1 a 2%.
 
 
-![image](https://github.com/RafaelRcruz/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/044ca6d5-91fe-4049-b75c-14646ab22805)
+![image](https://github.com/RafaelRcruz/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/d76bc8f7-e005-463b-9dd6-14692bb7efe1)
+
 
 
 Período de retorno
